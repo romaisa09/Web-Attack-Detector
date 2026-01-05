@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Login</title>
+<style>
+body{
+    height:100vh;
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#020617,#0f172a);
+    font-family:Arial;
+}
+.card{
+    width:360px;
+    padding:35px 30px;
+    background:#020617;
+    border-radius:12px;
+    border:1px solid #22c55e;
+    box-shadow:0 0 25px #22c55e;
+}
+h2{
+    color:#22c55e;
+    text-align:center;
+}
+input{
+    width:91%;
+    padding:12px;
+    margin-top:12px;
+    background:#020617;
+    border:1px solid #22c55e;
+    color:white;
+    border-radius:6px;
+}
+button{
+    width:100%;
+    padding:12px;
+    margin-top:18px;
+    background:#22c55e;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:6px;
+}
+.msg{
+    color:#ef4444;
+    text-align:center;
+    margin-top:10px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+<h2>Admin Login</h2>
+<form method="post">
+<input name="user" placeholder="Username" required>
+<input type="password" name="pass" placeholder="Password" required>
+<button type="submit">Login</button>
+<div class="msg">{{ msg }}</div>
+</form>
+</div>
+</body>
+</html>
